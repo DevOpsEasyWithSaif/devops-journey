@@ -1,8 +1,8 @@
 # الدرس ⁦1⁩: الـ ⁦Terminal⁩ والـ ⁦Filesystem⁩
 
-الفيديو: ⁦https://www.youtube.com/watch?v=lvb6h9TMVUk⁩
+الفيديو: https://www.youtube.com/watch?v=lvb6h9TMVUk
 
-الـ ⁦Lab⁩ على ⁦Killercoda⁩: ⁦https://killercoda.com/devopseasywithsaif/scenario/linux-lesson-01⁩
+الـ ⁦Lab⁩ على ⁦Killercoda⁩: https://killercoda.com/devopseasywithsaif/scenario/linux-lesson-01
 
 ## اللي اتعلمناه
 
