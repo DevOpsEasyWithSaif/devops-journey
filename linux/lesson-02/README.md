@@ -1,6 +1,8 @@
 # الدرس 2: المستخدمين والمجموعات والصلاحيات
 
-الفيديو: ⁦https://www.youtube.com/watch?v=304Iud9wYiI⁩
+الفيديو: https://www.youtube.com/watch?v=304Iud9wYiI
+
+الـ ⁦Lab⁩ على ⁦Killercoda⁩: https://killercoda.com/devopseasywithsaif/scenario/linux-lesson-02
 
 ## اللي اتعلمناه
 
