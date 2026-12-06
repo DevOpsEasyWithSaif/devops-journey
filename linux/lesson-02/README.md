@@ -2,7 +2,7 @@
 
 الفيديو: https://www.youtube.com/watch?v=304Iud9wYiI
 
-الـ ⁦Lab⁩ على ⁦Killercoda⁩: https://killercoda.com/devopseasywithsaif/scenario/linux-lesson-02
+الـ ⁦Lab⁩ على ⁦Killercoda⁩: https://killercoda.com/warshet-barmaga/scenario/linux-lesson-02
 
 ## اللي اتعلمناه
 
