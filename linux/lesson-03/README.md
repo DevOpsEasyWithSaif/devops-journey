@@ -17,6 +17,8 @@
 
 https://github.com/DevOpsEasyWithSaif/killercoda-labs/tree/main/linux-lesson-03
 
+الـ ⁦Lab⁩ على ⁦Killercoda⁩: https://killercoda.com/warshet-barmaga/scenario/linux-lesson-03
+
 البيئة بتجهّز لوحدها فولدر `~/lab3` فيه لوجز وملفات قديمة وملفات tmp. الـ Lab ثمان خطوات، وكل خطوة ليها زرار Check:
 
 1. حدّث الباكجز وركّب `tree` وامسحه بـ `purge` و `autoremove`.
