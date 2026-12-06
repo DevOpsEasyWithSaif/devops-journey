@@ -10,7 +10,7 @@ The repo that goes with the YouTube course **DevOps Easy with Saif**. Lessons ar
 
 | | |
 |---|---|
-| القناة على YouTube | https://www.youtube.com/@DevOpsEasyWithSaif |
+| القناة على YouTube | https://www.youtube.com/@warshet_barmaga |
 | كورس DevOps من الصفر بالعربي (Playlist) | https://www.youtube.com/playlist?list=PLDjhogcu9pcU |
 | خريطة المنهج كاملة (12 فصل) | https://www.youtube.com/watch?v=SAc5BsxSX4A |
 | الدرس 1: Linux - الـ Terminal والـ Filesystem | https://www.youtube.com/watch?v=lvb6h9TMVUk |
@@ -95,5 +95,5 @@ devops-journey/
 
 ## تابعني | Follow
 
-- YouTube: https://www.youtube.com/@DevOpsEasyWithSaif
+- YouTube: https://www.youtube.com/@warshet_barmaga
 - لو في درس عايزه أو سؤال، اكتبه في كومنتات الفيديو.
