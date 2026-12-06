@@ -2,7 +2,7 @@
 
 مستودع الكورس: كل درس فيه ملفاته، والـ Labs بحلولها، والمسارات اللي بنمشي عليها من الصفر لحد DevSecOps.
 
-The repo that goes with the YouTube course **DevOps Easy with Saif**. Lessons are in Egyptian Arabic with English tech terms, and every lesson comes with a lab you actually do, not just watch.
+The repo that goes with the YouTube course **ورشة البرمجة**. Lessons are in Egyptian Arabic with English tech terms, and every lesson comes with a lab you actually do, not just watch.
 
 ---
 
